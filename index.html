@@ -621,169 +621,169 @@ const ACQUIS = [
 ];
 
 /*NEWS:START*/
-const NEWS_UPDATED = '2026-11-19';
+const NEWS_UPDATED = '2026-11-26';
 const NEWS = [
-    {
-      "d": "2026-11-19",
-      "k": "Cybersécurité",
-      "t": "PHP : mises à jour de sécurité attendues aujourd'hui pour PHP 8.2 à 8.5",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/mise-a-jour-php-faille-critique-19-novembre-2026/",
-      "r": "Les équipes PHP publient aujourd'hui des correctifs pour les branches 8.2 à 8.5, dont au moins une faille critique qui demande une configuration non standard. Il faut installer les nouvelles versions dès leur sortie ; en attendant, désactiver session.upload_progress.enabled limite le risque lié à la CVE-2026-115560."
-    },
-    {
-      "d": "2026-11-18",
-      "k": "Système",
-      "t": "Windows Server 2028 : la préversion publique est disponible, voici les nouveautés",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/windows-server-2028-preversion-publique-nouveautes/",
-      "r": "Annoncée à Microsoft Ignite 2026, la préversion apporte un Server Core durci par défaut, Trusted Launch et machines virtuelles confidentielles pour Hyper-V, NVMe activé par défaut et volume système en ReFS. La date de sortie et les prix ne sont pas connus : la tester en laboratoire via le programme Windows Server Insider, jamais en production."
-    },
-    {
-      "d": "2026-11-18",
-      "k": "Système",
-      "t": "Intune peut désormais gérer des serveurs Windows Server (préversion)",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/intune-gerer-serveurs-windows-server-preversion/",
-      "r": "Les serveurs joints à Entra ID (ou en jonction hybride) peuvent être inscrits dans Intune : configuration, conformité, applications et fenêtres de maintenance. À tester hors production, en vérifiant les affectations « All devices » et en évitant les paramètres en double avec les GPO."
-    },
-    {
-      "d": "2026-11-18",
-      "k": "Cybersécurité",
-      "t": "NGINX2Root : deux failles critiques (HTTP/2) permettent de prendre le contrôle de NGINX",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/nginx2root-failles-cve-2026-123007-rce/",
-      "r": "Les CVE-2026-123007 et CVE-2026-123633 (CVSS 9,2) permettent une exécution de code à distance sans authentification ; aucune exploitation n'est signalée pour l'instant. Il faut passer en NGINX 1.30.7 ou 1.31.9 en commençant par les serveurs exposés, ou désactiver HTTP/2 (http2 off;) en attendant."
-    },
-    {
-      "d": "2026-11-18",
-      "k": "Cybersécurité",
-      "t": "Java4Shell (CVE-2026-114938) : faille Base64 de Java, Keycloak, Jira et Jenkins visés",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/java4shell-faille-critique-java-openjdk/",
-      "r": "Une écriture hors limites dans le décodeur Base64 de Java touche OpenJDK 17 et suivants sur les processeurs x86-64 avec AVX-512 VBMI (ARM64 et Java 8/11 non concernés). Il faut passer en 17.0.21.1, 21.0.13.1, 25.0.5.1 ou 27.0.1.1 et redémarrer les services, en priorité ceux exposés sur Internet."
-    },
-    {
-      "d": "2026-11-18",
-      "k": "Système",
-      "t": "Windows Server 2028 : Server Core est durci par défaut dès l'installation",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/windows-server-2028-server-core-durci-par-defaut/",
-      "r": "La préversion applique des centaines de réglages de sécurité alignés sur CIS et DISA STIG (SMB signé, pare-feu actif, RDP avec NLA), imposés par stratégie. Certains scripts d'administration de Windows Server 2025 peuvent échouer : tester en laboratoire et mesurer avec Get-MSHardenedPolicyScore."
-    },
-    {
-      "d": "2026-11-18",
-      "k": "Système",
-      "t": "PowerShell 7 sera intégré à Windows : Windows PowerShell 5.1 est déprécié",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/powershell-7-integre-windows-powershell-5-1-deprecie/",
-      "r": "Microsoft annonce PowerShell 7 par défaut dans la prochaine version de Windows ; la 5.1 devient une fonctionnalité à la demande avant d'être retirée plus tard. Il faut inventorier les scripts et tâches qui lancent powershell.exe et tester PSEdition (Desktop ou Core) pour les adapter."
-    },
-    {
-      "d": "2026-11-17",
-      "k": "Cybersécurité",
-      "t": "NoisyTCP (CVE-2026-99288) : une faille du noyau Linux fait planter un serveur à distance",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/noisytcp-cve-2026-99288-faille-noyau-linux-tcp/",
-      "r": "Une condition de concurrence dans la pile TCP, présente depuis 2015, permet à un attaquant distant de provoquer un kernel panic (déni de service, sans exécution de code démontrée). Il faut installer le noyau corrigé dès que la distribution le propose (Debian 12 et 13 le sont déjà ; correctifs amont dans les noyaux 6.12.117, 6.18.63 et 7.3.4)."
-    },
-    {
-      "d": "2026-11-17",
-      "k": "Cybersécurité",
-      "t": "Optimizely piraté : 178 organisations ont servi du code malveillant à leurs visiteurs",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/optimizely-pirate-scripts-malveillants-cnn-bbc-zoom/",
-      "r": "Le 16 novembre, des attaquants ont modifié le script de la plateforme de tests A/B Optimizely, ce qui a injecté du code volant des données de cartes bancaires et remplaçant des adresses de cryptomonnaie sur des sites comme Air France, IKEA ou Zoom. Optimizely dit avoir corrigé la faille ; il reste à surveiller ses relevés bancaires et à mettre à jour iOS (18.7.3, 26.3 ou plus)."
-    },
-    {
-      "d": "2026-11-17",
-      "k": "Système",
-      "t": "PostgreSQL : 52 failles corrigées, dont une vieille de 22 ans (CVE-2026-6460)",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/postgresql-52-failles-cve-2026-6460-mise-a-jour/",
-      "r": "Les versions 18.7, 17.12, 16.16, 15.20 et 14.25 (dernière de la branche 14, en fin de vie) corrigent 52 failles, dont une confusion de types permettant d'exécuter du code avec le compte du serveur. Il faut mettre à jour le serveur, ses extensions et les outils clients (pg_dump, pg_restore), puis redémarrer PostgreSQL."
-    },
-    {
-      "d": "2026-11-16",
-      "k": "Système",
-      "t": "Microsoft 365 : un correctif Windows défectueux à l'origine de la panne mondiale",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/panne-microsoft-365-rapport-post-incident-bug-windows/",
-      "r": "Selon le rapport préliminaire de Microsoft, un défaut de concurrence dans un correctif Windows déployé sur les passerelles réseau de Microsoft 365 a saturé plus de 80 % des serveurs, avec Exchange Online le plus touché (12-13 novembre, près de 24 h). À retenir : tester sur du matériel représentatif, garder de la capacité de réserve et pouvoir revenir en arrière vite."
-    },
-    {
-      "d": "2026-11-16",
-      "k": "Système",
-      "t": "Erreur 0x80041008 : Microsoft publie des mises à jour hors bande pour l'activation",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/windows-mise-a-jour-hors-bande-activation-slmgr-080041008/",
-      "r": "Microsoft a publié le 13 novembre des correctifs optionnels (par exemple KB5136489 pour Windows Server 2025 et KB5136487 pour Server 2022) qui réparent slmgr.vbs /ipk et /skms-domain. À installer seulement si les scripts de déploiement ou la configuration KMS sont concernés ; disponibles sur le Catalogue Microsoft Update."
-    },
-    {
-      "d": "2026-11-14",
-      "k": "Cybersécurité",
-      "t": "Check Point : passerelles piratées via PHP2Shell, avec porte dérobée et wiper ESXi",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/check-point-php2shell-wiper-esxi-tsga/",
-      "r": "Des attaquants ont exploité PHP2Shell (CVE-2026-109618 et CVE-2026-109619) sur le portail VPN SSL Mobile Access de passerelles Check Point, pris le contrôle root, installé la porte dérobée TSGA, puis rebondi en SSH vers un hôte VMware ESXi pour lancer un wiper. Il faut installer le Jumbo Hotfix de novembre sur les serveurs de gestion et les passerelles, en commençant par les portails exposés sur Internet."
-    },
-    {
-      "d": "2026-11-13",
-      "k": "Système",
-      "t": "Windows : les mises à jour de novembre font échouer l'activation (erreur 0x80041008)",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/windows-activation-slmgr-erreur-080041008/",
-      "r": "Depuis les mises à jour du 10 novembre, slmgr.vbs /ipk et /skms-domain échouent sur Windows 10 22H2, Windows 11 23H2 et Windows Server 2019, 2022 et 2025 ; les machines déjà activées ne sont pas touchées. Microsoft annonce un correctif sans date : en attendant, vérifier les scripts de déploiement qui utilisent ces commandes."
-    },
-    {
-      "d": "2026-11-12",
-      "k": "Système",
-      "t": "Xen Orchestra : une faille critique déjà exploitée menace les hôtes XCP-ng",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/xen-orchestra-faille-critique-vsa-2026-062-exploitee/",
-      "r": "Un cookie d'authentification forgé suffit pour obtenir les droits d'administrateur sur l'API REST de Xen Orchestra, ce qui peut mener à la prise de contrôle d'un hôte XCP-ng ; la faille est activement exploitée. Il faut passer en XOA 6.10.1 (ou 6.9.2 en stable), ne jamais exposer l'interface sur Internet et chercher des traces de compromission."
-    },
-    {
-      "d": "2026-11-12",
-      "k": "Cybersécurité",
-      "t": "Apache : une faille critique dans HTTP/2 permet l'exécution de code à distance",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/faille-apache-http2-cve-2026-119618-rce/",
-      "r": "La CVE-2026-119618 (CVSS 9,8 selon Red Hat) touche le module mod_http2 d'Apache HTTP Server 2.4.55 à 2.4.70, uniquement si HTTP/2 est activé, et peut permettre d'exécuter du code sans authentification. Il faut passer en 2.4.71 ou, en attendant, désactiver HTTP/2 (a2dismod http2)."
-    },
-    {
-      "d": "2026-11-12",
-      "k": "Cybersécurité",
-      "t": "NAS Synology : deux failles de DSM exploitables sans authentification",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/nas-synology-dsm-failles-sans-authentification-novembre-2026/",
-      "r": "Synology corrige une injection SQL critique dans l'API d'authentification de DSM (CVE-2026-76954, CVSS 9,8) et un contournement d'authentification dans rsync, plus 25 autres failles. Il faut installer au minimum DSM 7.4.1-90080-1, 7.3.2-86009-5, 7.2.2-72806-10 ou 7.2.1-69057-13."
-    },
-    {
-      "d": "2026-11-12",
-      "k": "Système",
-      "t": "SQL Server lent après les mises à jour Windows : Microsoft confirme le bug",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/sql-server-serveurs-lies-connexions-ouvertes-mises-a-jour-windows/",
-      "r": "Depuis les mises à jour du 13 octobre, les connexions des serveurs liés (fournisseurs OLE DB, ex. Oracle ou PostgreSQL) restent ouvertes et s'accumulent, ce qui ralentit SQL Server. Pas de correctif pour l'instant (une mise à jour hors bande est annoncée) : fermer les connexions inactives ou redémarrer le service en attendant."
-    },
-    {
-      "d": "2026-11-11",
-      "k": "Système",
-      "t": "Patch Tuesday de novembre 2026 : 1 093 failles corrigées, dont un zero-day Outlook",
-      "s": "IT-Connect",
-      "u": "https://www.it-connect.fr/patch-tuesday-novembre-2026-recapitulatif/",
-      "r": "Microsoft corrige 1 093 failles, dont un zero-day exploité dans Outlook (CVE-2026-124194, fuite de hash NTLMv2) et une exécution de code à distance critique sur LDAP des contrôleurs de domaine (CVE-2026-119958, CVSS 9,8). Ordre conseillé : postes (Office), contrôleurs de domaine, serveurs Exchange, puis hôtes Hyper-V."
-    },
-    {
-      "d": "2026-11-10",
-      "k": "Système",
-      "t": "Windows 11 : le Patch Tuesday de novembre corrige une faille Outlook exploitée",
-      "s": "Le Crabe Info",
-      "u": "https://lecrabeinfo.net/mises-a-jour-windows/windows-11-kb5132061-novembre-2026/",
-      "r": "La mise à jour KB5132061 corrige une faille zero-day exploitée dans Outlook (CVE-2026-124194, vol de hash NTLMv2) et renforce NTLM par défaut. PowerShell contrôle aussi plus strictement la signature des scripts : réenregistrer et resigner les scripts en UTF-8 avec BOM."
-    }
-  ];
+  {
+    "d": "2026-11-26",
+    "k": "Système",
+    "t": "Windows : les mises à jour de novembre perturbent l'authentification NTLM",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
+    "r": "Depuis les mises à jour de novembre 2026, certains équipements tiers (proxys d'authentification, SSO) voient leur authentification NTLM refusée par Windows 11 et Windows Server 2016 à 2025, à cause de la signature NTLM. Mettre à jour le produit ou passer à Kerberos ; en dépannage, la valeur ClientAllowUnsignedNtlm=1 est temporaire."
+  },
+  {
+    "d": "2026-11-25",
+    "k": "Système",
+    "t": "VMware vCenter et ESX : trois nouvelles failles critiques après la zero-day",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/vmware-vcenter-esx-cve-2026-123903-failles-novembre/",
+    "r": "Broadcom corrige 23 failles (ESX, vCenter, Workstation, Fusion, VMware Tools), dont CVE-2026-123903 (contournement d'authentification vmdir) et deux failles ESX VAIO, toutes à 9,8 ; aucune exploitation connue. Installer vCenter 9.1.2, 9.0.2.0300 ou 8.0 U3m et les builds ESX correspondants : les versions 9.0 et 9.1 de la semaine dernière ne suffisent pas."
+  },
+  {
+    "d": "2026-11-24",
+    "k": "Cybersécurité",
+    "t": "Google Chrome : une seule faille corrigée, mais critique (CVE-2026-134401)",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/cve-2026-134401-faille-critique-chrome/",
+    "r": "Une faille de validation dans le composant Variations (CVSS 9,6 selon la CISA) pourrait permettre d'exécuter du code hors du bac à sable via une page HTML piégée ; aucune exploitation signalée. Passer à Chrome 158.0.8127.88 ou plus (156.0.8078.114 en Extended Stable) puis relancer le navigateur."
+  },
+  {
+    "d": "2026-11-24",
+    "k": "Cybersécurité",
+    "t": "Entra Connect Health : une faille exploitée a exposé les e-mails d'admins de tenants",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/entra-connect-health-faille-exploitee-metadonnees-tenants/",
+    "r": "Microsoft confirme qu'une faille de l'API Entra Connect Health, introduite le 23 juillet et détectée le 9 novembre, a servi à lire des métadonnées de tenants, dont les adresses e-mail d'administrateurs. Correctif déjà appliqué côté Microsoft : aucune mise à jour à faire, mais se méfier des fausses alertes (hameçonnage ciblé) dans les semaines à venir."
+  },
+  {
+    "d": "2026-11-23",
+    "k": "Réseau",
+    "t": "GL.iNet : le cloud GoodCloud détourné pour infecter des routeurs et des KVM",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/gl-inet-goodcloud-routeurs-kvm-malware/",
+    "r": "GL.iNet a corrigé le 20 novembre une faille de son service cloud GoodCloud, utilisée pour installer un malware sur des routeurs et des KVM ; le correctif ne nettoie pas les appareils déjà infectés. Installer le dernier firmware stable de son modèle, rechercher les processus suspects et, selon des chercheurs tiers, réinstaller le firmware sans conserver les réglages."
+  },
+  {
+    "d": "2026-11-21",
+    "k": "Système",
+    "t": "Sysinternals : Autoruns arrive sur Linux et Process Explorer sur macOS",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/sysinternals-autoruns-linux-process-explorer-macos/",
+    "r": "Microsoft publie Autoruns 1.0 pour Linux, un outil en ligne de commande qui recense ce qui démarre automatiquement (unités systemd, tâches cron, fichiers de démarrage du shell, règles udev), et Process Explorer 1.0 pour macOS 14 ou plus. Utile pour auditer un serveur Linux ; l'option --root permet d'analyser un système monté hors ligne."
+  },
+  {
+    "d": "2026-11-20",
+    "k": "Système",
+    "t": "Intune : les fenêtres de maintenance pour Windows Update sont disponibles",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/intune-fenetres-de-maintenance-windows-update/",
+    "r": "Intune permet de choisir quand Windows Update télécharge, installe et redémarre (fenêtres de 2 à 24 h, ponctuelles ou récurrentes), sur Windows 11 24H2 avec la mise à jour de février 2026 (build 26100.7840) ou plus récente. À tester d'abord sur un groupe pilote : certaines actions, comme les mises à jour accélérées, peuvent encore sortir de la fenêtre."
+  },
+  {
+    "d": "2026-11-20",
+    "k": "Cybersécurité",
+    "t": "FastUnlock : une zero-day Windows 11 contourne l'écran de verrouillage et BitLocker",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/fastunlock-zero-day-windows-11-bitlocker-narrateur/",
+    "r": "Un chercheur a publié FastUnlock : depuis « J'ai oublié mon code PIN », le Narrateur permet de lancer un programme depuis une clé USB et, selon lui, de contourner BitLocker en configuration TPM seul (accès physique requis, affirmations non vérifiées). Aucun correctif sur Windows 11 26H2 : désactiver le Narrateur en attendant ; un correctif pourrait arriver au Patch Tuesday du 9 décembre."
+  },
+  {
+    "d": "2026-11-20",
+    "k": "Cybersécurité",
+    "t": "NAS Synology : DSM corrige deux failles critiques, dont NGINX2Root",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/nginx2root-synology-dsm-faille-oauth-cve-2026-120382/",
+    "r": "Synology corrige NGINX2Root (CVE-2026-123007, HTTP/2) et une injection d'arguments dans le paquet OAuth Service (CVE-2026-120382, CVSS 9,8), exploitables sans authentification ; aucune exploitation signalée. Installer DSM 7.4.1-90080 Update 2 ou 7.3.2-86009 Update 6 ; en attendant, désactiver HTTP/2 et arrêter OAuth Service."
+  },
+  {
+    "d": "2026-11-19",
+    "k": "Système",
+    "t": "Active Directory : repérer les mots de passe compromis avec un outil gratuit",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/specops-password-auditor-audit-active-directory/",
+    "r": "Article en partenariat avec Specops : Specops Password Auditor (gratuit, lecture seule) détecte dans l'annuaire les mots de passe présents dans des fuites, identiques ou vides, et les comptes obsolètes, avec rapport PDF et CSV. Faire changer en priorité les mots de passe des comptes à privilèges signalés et auditer les droits de réplication de l'annuaire."
+  },
+  {
+    "d": "2026-11-19",
+    "k": "Système",
+    "t": "VMware vCenter : faille critique exploitée en zero-day depuis septembre 2026",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/vmware-vcenter-cve-2026-123890-zero-day/",
+    "r": "La CVE-2026-123890 (CVSS 9,8) touche le service d'annuaire vmdir de vCenter et permet d'ouvrir une session administrateur sans mot de passe ; Mandiant l'attribue à un groupe lié à la Chine. Appliquer le correctif (9.1.1.0200, 9.0.2.0200 ou 8.0 Update 3m) ; le cloisonnement réseau ne suffit pas."
+  },
+  {
+    "d": "2026-11-19",
+    "k": "Cybersécurité",
+    "t": "phpAfterShell : PHP corrige sept failles critiques, dont deux variantes de PHP2Shell",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/phpaftershell-cve-2026-126714-php-failles-critiques/",
+    "r": "Sept failles (CVSS 9,2) sont corrigées dans PHP 8.5.13, 8.4.28, 8.3.37 et 8.2.36, dont phpAfterShell (CVE-2026-126714) sur les sessions par fichiers. Mettre à jour ; sinon, session.upload_progress.enabled=0 et désactiver la réutilisation de connexions PHP-FPM."
+  },
+  {
+    "d": "2026-11-19",
+    "k": "Cybersécurité",
+    "t": "Commission européenne : une cyberattaque menée avec l'outil ARTEX ?",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/commission-europeenne-cyberattaque-artex/",
+    "r": "Détectée dès le 22 octobre, l'attaque a perturbé plusieurs applications internes pendant plus de dix jours ; selon Politico, les pirates auraient utilisé ARTEX, un framework open source d'agents IA pour tests d'intrusion. Réviser les systèmes exposés, anciens ou mal surveillés, et consulter l'avis du FBI sur ARTEX."
+  },
+  {
+    "d": "2026-11-19",
+    "k": "Cybersécurité",
+    "t": "PHP : mises à jour de sécurité attendues aujourd'hui pour PHP 8.2 à 8.5",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/mise-a-jour-php-faille-critique-19-novembre-2026/",
+    "r": "Les équipes PHP publient aujourd'hui des correctifs pour les branches 8.2 à 8.5, dont au moins une faille critique qui demande une configuration non standard. Il faut installer les nouvelles versions dès leur sortie ; en attendant, désactiver session.upload_progress.enabled limite le risque lié à la CVE-2026-115560."
+  },
+  {
+    "d": "2026-11-18",
+    "k": "Système",
+    "t": "Windows Server 2028 : la préversion publique est disponible, voici les nouveautés",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/windows-server-2028-preversion-publique-nouveautes/",
+    "r": "Annoncée à Microsoft Ignite 2026, la préversion apporte un Server Core durci par défaut, Trusted Launch et machines virtuelles confidentielles pour Hyper-V, NVMe activé par défaut et volume système en ReFS. La date de sortie et les prix ne sont pas connus : la tester en laboratoire via le programme Windows Server Insider, jamais en production."
+  },
+  {
+    "d": "2026-11-18",
+    "k": "Système",
+    "t": "Intune peut désormais gérer des serveurs Windows Server (préversion)",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/intune-gerer-serveurs-windows-server-preversion/",
+    "r": "Les serveurs joints à Entra ID (ou en jonction hybride) peuvent être inscrits dans Intune : configuration, conformité, applications et fenêtres de maintenance. À tester hors production, en vérifiant les affectations « All devices » et en évitant les paramètres en double avec les GPO."
+  },
+  {
+    "d": "2026-11-18",
+    "k": "Cybersécurité",
+    "t": "NGINX2Root : deux failles critiques (HTTP/2) permettent de prendre le contrôle de NGINX",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/nginx2root-failles-cve-2026-123007-rce/",
+    "r": "Les CVE-2026-123007 et CVE-2026-123633 (CVSS 9,2) permettent une exécution de code à distance sans authentification ; aucune exploitation n'est signalée pour l'instant. Il faut passer en NGINX 1.30.7 ou 1.31.9 en commençant par les serveurs exposés, ou désactiver HTTP/2 (http2 off;) en attendant."
+  },
+  {
+    "d": "2026-11-18",
+    "k": "Cybersécurité",
+    "t": "Java4Shell (CVE-2026-114938) : faille Base64 de Java, Keycloak, Jira et Jenkins visés",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/java4shell-faille-critique-java-openjdk/",
+    "r": "Une écriture hors limites dans le décodeur Base64 de Java touche OpenJDK 17 et suivants sur les processeurs x86-64 avec AVX-512 VBMI (ARM64 et Java 8/11 non concernés). Il faut passer en 17.0.21.1, 21.0.13.1, 25.0.5.1 ou 27.0.1.1 et redémarrer les services, en priorité ceux exposés sur Internet."
+  },
+  {
+    "d": "2026-11-18",
+    "k": "Système",
+    "t": "Windows Server 2028 : Server Core est durci par défaut dès l'installation",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/windows-server-2028-server-core-durci-par-defaut/",
+    "r": "La préversion applique des centaines de réglages de sécurité alignés sur CIS et DISA STIG (SMB signé, pare-feu actif, RDP avec NLA), imposés par stratégie. Certains scripts d'administration de Windows Server 2025 peuvent échouer : tester en laboratoire et mesurer avec Get-MSHardenedPolicyScore."
+  },
+  {
+    "d": "2026-11-18",
+    "k": "Système",
+    "t": "PowerShell 7 sera intégré à Windows : Windows PowerShell 5.1 est déprécié",
+    "s": "IT-Connect",
+    "u": "https://www.it-connect.fr/powershell-7-integre-windows-powershell-5-1-deprecie/",
+    "r": "Microsoft annonce PowerShell 7 par défaut dans la prochaine version de Windows ; la 5.1 devient une fonctionnalité à la demande avant d'être retirée plus tard. Il faut inventorier les scripts et tâches qui lancent powershell.exe et tester PSEdition (Desktop ou Core) pour les adapter."
+  }
+];
 /*NEWS:END*/
 
 /* ---------- rendering ---------- */
